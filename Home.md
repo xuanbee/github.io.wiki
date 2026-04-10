@@ -1,4 +1,6 @@
 # 生产公钥私钥
+## 终端
+右键 Git Bash Here 
 ## 默认
 ssh-keygen -t rsa -C "xuanbee007@163.com" 
 ## 对应
